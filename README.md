@@ -1,14 +1,17 @@
-# reading-friendly-writing
+# plain-language
 
-An agent skill for plain, easy-to-read writing. It always applies. Part 1 removes AI writing patterns from all text. Part 2 shapes chat replies for a reader who tires on long text: the answer comes first, steps are numbered, and side issues wait.
+Agent skills for plain communication and documentation. Each skill is a folder under `skills/` with a `SKILL.md`.
 
-The skill is in `skills/reading-friendly-writing/SKILL.md`. Run `bash check.sh` after each change; it checks the mechanical rules.
+- `plain-writing` removes AI writing patterns from all text: chat, files, commits, PRs and messages. It always applies.
+- `easy-reading` shapes chat replies for a user who reads long text slowly: the answer comes first, steps are numbered, side issues wait, and text to copy comes without quote bars. It always applies to chat replies and works together with `plain-writing`.
+
+Run `bash check.sh` after each change. It checks the mechanical rules of both skills.
 
 ## Sources
 
-The skill is a rewrite, not a copy. Each source was last reviewed at the commit below. The next review reads only upstream changes since that commit.
+The skills are a rewrite, not a copy. Each source was last reviewed at the commit below. The next review reads only upstream changes since that commit.
 
 - unslop by Lauren Tan, at `2f87c85`: https://github.com/cursor/plugins/tree/2f87c85/pstack/skills/unslop
 - i-have-adhd by Ayoub Ghriss, at `5a9244e`: https://github.com/ayghri/i-have-adhd/tree/5a9244e/skills/i-have-adhd
 
-Both are MIT licensed. Their license texts are in `NOTICE.md`.
+Both are MIT licensed. Their license texts are in `NOTICE.md`. `plain-writing` draws on unslop, and `easy-reading` on i-have-adhd.
