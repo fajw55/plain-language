@@ -15,3 +15,7 @@ The skills are a rewrite, not a copy. Each source was last reviewed at the commi
 - i-have-adhd by Ayoub Ghriss, at `5a9244e`: https://github.com/ayghri/i-have-adhd/tree/5a9244e/skills/i-have-adhd
 
 Both are MIT licensed. Their license texts are in `NOTICE.md`. `plain-writing` draws on unslop, and `easy-reading` on i-have-adhd.
+
+## License
+
+MIT, see `LICENSE`. The upstream copyright notices stay in `NOTICE.md`, as their MIT licenses require.
