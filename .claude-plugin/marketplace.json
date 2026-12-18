@@ -1,0 +1,14 @@
+{
+  "name": "plain-language",
+  "description": "Skills for plain communication and documentation.",
+  "owner": {
+    "name": "Alan Jug"
+  },
+  "plugins": [
+    {
+      "name": "plain-language",
+      "source": "./",
+      "description": "Plain writing without AI patterns, and chat replies that are easy to read."
+    }
+  ]
+}

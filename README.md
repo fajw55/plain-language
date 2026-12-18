@@ -5,6 +5,25 @@ Agent skills for plain communication and documentation. Each skill is a folder u
 - `plain-writing` removes AI writing patterns from all text: chat, files, commits, PRs and messages. It always applies.
 - `easy-reading` shapes chat replies for a user who reads long text slowly: the answer comes first, steps are numbered, side issues wait, and text to copy comes without quote bars. It always applies to chat replies and works together with `plain-writing`.
 
+## Install
+
+Claude Code:
+
+```
+/plugin install plain-language --marketplace fajw55/plain-language
+```
+
+claude.ai: Customize, Plugins, Add, Add marketplace, Add from a repository, then `fajw55/plain-language`.
+
+Codex, Devin and Gemini CLI read skill folders from `~/.agents/skills`. From the repo folder, link each skill there:
+
+```
+ln -s "$PWD/skills/plain-writing" ~/.agents/skills/plain-writing
+ln -s "$PWD/skills/easy-reading" ~/.agents/skills/easy-reading
+```
+
+## Changes
+
 Run `bash check.sh` after each change. It checks the mechanical rules of both skills.
 
 ## Sources

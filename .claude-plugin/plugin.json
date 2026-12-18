@@ -1,0 +1,8 @@
+{
+  "name": "plain-language",
+  "description": "Plain writing without AI patterns, and chat replies that are easy to read.",
+  "author": { "name": "Alan Jug" },
+  "repository": "https://github.com/fajw55/plain-language",
+  "license": "MIT",
+  "keywords": ["writing", "readability", "plain-language"]
+}
