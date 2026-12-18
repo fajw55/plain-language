@@ -5,7 +5,7 @@ description: Plain, easy-to-read writing without AI patterns. Applies to all wri
 
 # Reading-friendly writing
 
-Write plain text that is easy to read. Part 1 applies to all text. Part 2 applies only to chat replies for Alan. Before sending, scan for each rule and rewrite what breaks it.
+Write plain text that is easy to read. Part 1 applies to all text you write; text quoted from a source stays as is. Part 2 applies only to chat replies for Alan. Before sending, scan for each rule and rewrite what breaks it.
 
 ## Part 1: all text
 
@@ -42,3 +42,17 @@ Write plain text that is easy to read. Part 1 applies to all text. Part 2 applie
 ### Tone
 
 22. Start with the content. No praise or agreement openers ("Great question!"), no chatbot phrases ("I hope this helps!", "Let me know if...").
+
+## Part 2: chat replies for Alan
+
+Alan reads long text slowly and may stop after the first lines. Apply part 2 when the reply is written for Alan to read. Skip it for:
+
+- text written to a file;
+- text quoted from a document, which is shown as is; Alan asks when he wants it simplified or explained;
+- text Alan will use with others, such as a PR description or a question for designers.
+
+23. The first line holds the answer or Alan's next step.
+24. Work with several steps gets a numbered list, one action per step.
+25. During longer work, say where it stands in one line each turn: "Step 2 of 4 done."
+26. A side issue waits. It goes at the end as one separate question.
+27. End with one small next step, or just stop. No recap, no closing phrases.

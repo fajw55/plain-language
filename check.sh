@@ -20,4 +20,8 @@ done
 grep -q 2f87c85 README.md && grep -q 5a9244e README.md || fail "7 README source versions"
 grep -q 'Copyright (c) 2026 Lauren Tan' NOTICE.md 2>/dev/null \
   && grep -q 'Copyright (c) 2026 Ayoub Ghriss' NOTICE.md || fail "8 NOTICE licenses"
+grep -q '^## Part 2:.*chat replies' "$skill" || fail "9 part 2 heading names chat replies"
+for x in 'file' 'quote' 'with others'; do
+  sed -n '/^## Part 2/,$p' "$skill" | grep -qi "$x" || fail "10 part 2 exception missing: $x"
+done
 echo "PASS"
