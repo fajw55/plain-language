@@ -37,7 +37,7 @@ Write plain text that is easy to read. Part 1 applies to all text you write; tex
 18. A colon goes before a list or an example, not mid-sentence as a connector.
 19. Bold rarely. A bold lead-in ends in a period and adds new detail; a bold label and colon that restates its line ("**Performance:** Performance improved...") goes.
 20. Sentence case headings. Straight quotes. No decorative emojis.
-21. Commands and code go in code blocks. Other text the reader will copy, such as a PR description or a message, goes between two marker lines of exactly four em dashes, `————`, each with a blank line before and after it. The text in between is normal paragraphs, with no `>` quote bar. This marker is the only allowed em dash.
+21. Commands and code go in code blocks. Other text the reader will copy from a chat reply, such as a PR description or a message, goes between two marker lines of exactly four em dashes, `————`, each with a blank line before and after it. The text in between is normal paragraphs, with no `>` quote bar. This marker is the only allowed em dash.
 
 ### Tone
 
